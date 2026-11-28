@@ -55,7 +55,7 @@ a{
 .brand strong,.brand small{
    display:block;
    line-height:1.25
-s}
+}
 
 .brand strong{font:700 14px "Space Grotesk"}.brand small{font-size:11px;color:var(--muted)}
 .navigation{display:flex;align-items:center;gap:26px}
@@ -99,8 +99,8 @@ s}
 .eyebrow{
    font-size:10px;
    font-weight:700;
-   letter-spacing:
-   2px;color:var(--cyan);
+   letter-spacing:2px;
+   color:var(--cyan);
    margin:0 0 13px
 }
 
@@ -305,16 +305,61 @@ h1{
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tags span{font-size:9px;color:#bceaff;background:rgba(7,155,234,.12);border:1px solid rgba(7,155,234,.2);border-radius:20px;padding:4px 8px}
 .image-disclaimer{font-size:10px;color:#849ab4;margin-top:14px}
-.contact-section{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center;background:linear-gradient(120deg,rgba(7,155,234,.11),rgba(11,29,53,.8));border:1px solid var(--line);border-radius:20px;padding:32px;margin-bottom:55px}
+.contact-section{display:grid;grid-template-columns:1fr 1.1fr;gap:36px;align-items:start;background:linear-gradient(120deg,rgba(7,155,234,.11),rgba(11,29,53,.8));border:1px solid var(--line);border-radius:20px;padding:32px;margin-bottom:55px}
 .contact-intro p:last-child{color:var(--muted);font-size:13px}
-.contact-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.contact-cards{display:grid;grid-template-columns:1fr;gap:10px;margin-top:22px}
 .contact-card{display:flex;align-items:center;gap:12px;padding:14px;background:rgba(5,18,35,.7);border:1px solid var(--line);border-radius:12px;transition:border-color .2s,transform .2s}
 .contact-card:hover{border-color:var(--cyan);transform:translateY(-3px)}
 .contact-icon{font-size:21px;color:var(--cyan)}
 .contact-card small,.contact-card strong{display:block}.contact-card small{font-size:10px;color:var(--muted)}.contact-card strong{font-size:11px}
-.footer{width:min(1120px,90%);margin:auto;min-height:90px;display:flex;align-items:center;justify-content:space-between;gap:20px;border-top:1px solid var(--line)}
-.footer p{font-size:10px;color:var(--muted);margin:0}.footer-brand .brand-mark{font-size:26px}
+/* ---------- CV ---------- */
+.cv-section{margin-bottom:55px}
+.cv-card{display:flex;align-items:center;gap:24px;flex-wrap:wrap;padding:28px 32px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(120deg,rgba(8,185,231,.12),rgba(11,29,53,.85));box-shadow:var(--shadow)}
+.cv-icon{font-size:42px;width:74px;height:74px;display:grid;place-items:center;border-radius:18px;background:rgba(7,155,234,.14);border:1px solid var(--line)}
+.cv-text{flex:1;min-width:240px}
+.cv-text .section-title{margin-bottom:8px}
+.cv-text p:last-child{margin:0;color:var(--muted);font-size:13px}
+.cv-actions{display:flex;gap:12px;flex-wrap:wrap}
+
+/* ---------- Formulário ---------- */
+.contact-form{display:grid;gap:14px;padding:24px;background:rgba(5,18,35,.72);border:1px solid var(--line);border-radius:16px}
+.contact-form h3{font:600 19px "Space Grotesk";margin:0}
+.contact-form label{display:grid;gap:6px;font-size:12px;font-weight:600;color:#d9e9f8}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-form input,.contact-form textarea{width:100%;font:400 14px "DM Sans",Arial,sans-serif;color:var(--text);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:11px 13px;transition:border-color .2s,box-shadow .2s}
+.contact-form textarea{resize:vertical;min-height:120px}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:#6f869f}
+.contact-form input:focus,.contact-form textarea:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(49,210,239,.18)}
+.contact-form .invalid{border-color:#ff6b6b}
+.form-actions{display:flex;gap:10px;flex-wrap:wrap}
+.form-actions .button{border:0;cursor:pointer;font-family:inherit}
+.button-whatsapp{background:linear-gradient(100deg,#1faa59,#25d366);color:white}
+.form-error{margin:0;font-size:12px;color:#ff8a8a}
+.form-hint{margin:0;font-size:11px;color:var(--muted)}
+
+/* ---------- Rodapé ---------- */
+.footer{width:min(1120px,90%);margin:auto;border-top:1px solid var(--line);padding-top:40px}
+.footer-top{display:grid;grid-template-columns:1.4fr .8fr 1.2fr;gap:36px;padding-bottom:30px}
+.footer-about p{margin:14px 0 0;font-size:13px;color:var(--muted);max-width:340px}
+.footer h4{font:700 13px "Space Grotesk";letter-spacing:1px;text-transform:uppercase;color:var(--cyan);margin:0 0 14px}
+.footer-links,.footer-contact{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.footer-links a,.footer-contact>a{font-size:13px;color:#cfe0f3;transition:color .2s}
+.footer-links a:hover,.footer-contact>a:hover{color:var(--cyan)}
+.footer-brand .brand-mark{font-size:26px}
+.social-buttons{display:flex;gap:10px;margin-top:10px}
+.social{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.05);transition:transform .2s,background .2s,border-color .2s}
+.social svg{width:20px;height:20px;fill:#e6f2ff}
+.social:hover{transform:translateY(-4px)}
+.social.facebook:hover{background:#1877f2;border-color:#1877f2}
+.social.whatsapp:hover{background:#25d366;border-color:#25d366}
+.social.phone:hover{background:#079bea;border-color:#079bea}
+.social.mail:hover{background:#ea4335;border-color:#ea4335}
+.footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:20px;border-top:1px solid var(--line);min-height:70px}
+.footer-bottom p{font-size:11px;color:var(--muted);margin:0}
 .back-top{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line);color:var(--cyan)}
+.back-top:hover{border-color:var(--cyan)}
+@media(max-width:850px){.footer-top{grid-template-columns:1fr 1fr}.footer-about{grid-column:1/-1}.cv-card{padding:22px}}
+@media(max-width:620px){.form-row{grid-template-columns:1fr}.footer-top{grid-template-columns:1fr;gap:26px}.footer-bottom{padding:14px 0}.cv-card{justify-content:center;text-align:center}.cv-actions{justify-content:center}}
 @media(max-width:850px){.navigation{gap:14px}.hero{gap:15px}.about-grid{grid-template-columns:1fr}.projects-grid{grid-template-columns:repeat(2,1fr)}.contact-section{grid-template-columns:1fr;gap:15px}}
-@media(max-width:620px){.topbar{height:70px}.menu-toggle{display:block}.navigation{display:none;position:absolute;top:68px;left:5%;right:5%;z-index:20;padding:18px;background:#0b1d35;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch}.navigation.open{display:flex}.nav-link{padding:7px}.language-button{align-self:flex-start}.hero{grid-template-columns:1fr;padding-top:45px;text-align:center;gap:8px}.hero-description{margin:auto}.hero-actions,.hero-note{justify-content:center}.hero-visual{min-height:310px;grid-row:1}.profile-photo{width:225px}.floating-card{font-size:9px}.card-code{right:0;top:12%}.card-role{left:0;bottom:10%}.section-heading{display:block}.heading-side{text-align:left}.projects-grid{grid-template-columns:1fr}.project-image{height:205px}.project-content>p:not(.project-type){min-height:0}.contact-section{padding:22px}.contact-cards{grid-template-columns:1fr}.footer{padding:18px 0;flex-wrap:wrap}.footer p{order:3;width:100%}}
+@media(max-width:620px){.topbar{height:70px}.menu-toggle{display:block}.navigation{display:none;position:absolute;top:68px;left:5%;right:5%;z-index:20;padding:18px;background:#0b1d35;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch}.navigation.open{display:flex}.nav-link{padding:7px}.language-button{align-self:flex-start}.hero{grid-template-columns:1fr;padding-top:45px;text-align:center;gap:8px}.hero-description{margin:auto}.hero-actions,.hero-note{justify-content:center}.hero-visual{min-height:310px;grid-row:1}.profile-photo{width:225px}.floating-card{font-size:9px}.card-code{right:0;top:12%}.card-role{left:0;bottom:10%}.section-heading{display:block}.heading-side{text-align:left}.projects-grid{grid-template-columns:1fr}.project-image{height:205px}.project-content>p:not(.project-type){min-height:0}.contact-section{padding:22px}.contact-cards{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
